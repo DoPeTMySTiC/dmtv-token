@@ -1,0 +1,15 @@
+# DMTV predeploy checklist (no deploy yet)
+- [ ] Lawyer opinion Monday: MiCA, issuer, whitepaper, tax
+- [x] Final name/symbol: DruiD MagicaL TokeN VisioN (DMTV), case sensitive, locked 2026-12-12. DMT dropped (already used on Gate); DMTV not found on Gate at check. Recheck in Gate app form before deploy.
+- [x] Logo square PNG incl. 200x200 Gate size (dmt-token-logo-200.png), description EN/EL incl. ≤100-char Gate version. Website link only after druidmagicaltribe.com is republished (unpublished 2026-12-12).
+- [x] Dedicated DMTV wallet created in Gate app 2026-12-12 (Wallet 01 / Account 01, $0, seed offline with John). Still: GT gas only after lawyer, 2FA/backup check.
+- [ ] Allocation wallets separate: community, liquidity, treasury, team vesting, artists, airdrops
+- [x] Vesting/lock plan written (ALLOCATION-WALLETS-VESTING.md, locked 2026-12-12); liquidity lock min 12 months in draft, final duration after lawyer.
+- [ ] Initial buy decision after lawyer
+- [ ] Test parameters screenshot review before deploy (immutable)
+- [x] Announcement draft without profit promise (ANNOUNCEMENT-DRAFT.md) — not for publication before lawyer.
+- [ ] Records: contract address, tx hashes, allocation transfers
+- Symbol conflict resolved 2026-12-12: DMT already used on Gate (Dream Machine Token, DarkMeta), so John locked DMTV instead.
+- Gate Fun form checked 2026-12-12: name max30 (ours 26), ticker max12, image 200x200, banner 1500x500, description max100 chars, website/telegram/X, community on, tax/community incentive/initial buy optional. NO supply/decimals fields — platform fixed, unknown. Restricted region in cloud browser; John login from Greece to verify availability.
+- Wallet decision John 2026-12-12: new dedicated DMTV wallet, not Quick Wallet, not existing MetaMask.
+- No GT yet, no deploy. Initial buy decided only after lawyer.
