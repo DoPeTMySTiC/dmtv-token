@@ -123,3 +123,101 @@ re-locked before deploy — never silently.
 *Draft v2, 2026-12-12. Supersedes the 339-byte WHITEPAPER-DRAFT.md stub and
 expands WHITEPAPER-OUTLINE.md. Do not publish before the lawyer's written
 opinion.*
+
+## 9. Safeguards — δικλείδες ασφαλείας
+
+Researched 2026-12-14 from comparable community/social token practice and
+MiCA whitepaper guidance. These are design commitments to be confirmed
+with legal advice before any deploy. None of them is a promise of value.
+
+### 9.1 Contract safeguards
+- **Fixed, hard-capped supply in code**, not only in documents. No mint
+  function after initial creation, or minting only by multisig/governance
+  with a public cap. Any burn mechanic documented before deploy: when,
+  by whom, and how it is recorded.
+- **Audited libraries only** (for example OpenZeppelin AccessControl),
+  verified source code published on the block explorer, and the contract
+  code added to this repository before deploy for public inspection.
+- **Privileged functions disclosed**: mint, burn, pause, tax/fee changes,
+  blacklist, upgrade/proxy. If any exist, they sit behind multisig plus
+  a timelock (48 hours is the common baseline), never a single key.
+  Prefer a non-upgradeable contract; if upgradeable, the upgrade path
+  and who can trigger it are published in advance.
+- **Independent audit before public launch** where budget allows, and
+  the whitepaper states whether the technology was audited and what the
+  outcome was, as MiCA Annex I expects. An audit is a snapshot, so it
+  is paired with monitoring below.
+- **Continuous monitoring and circuit breakers**: on-chain alerts for
+  anomalous transfers, sudden minting, or treasury movement, with a
+  published incident-response contact and pause procedure.
+
+### 9.2 Treasury and key safeguards
+- **Multisig from day one** for treasury, community/events, and contract
+  ownership: 2-of-3 minimum for a small tribe treasury, moving to
+  3-of-5 as signers grow. Hardware wallets for all signers, no hot
+  wallet holding treasury funds.
+- **Public, labelled allocation wallets** published after deploy, with
+  monthly treasury reporting. Obscurity is treated as a risk, not a
+  feature.
+- **Separation of duties**: the person proposing a spend is not the only
+  person who can execute it. Airdrop/marketing hot wallet stays small
+  and is refilled only from its own allocation, with anti-sybil rules.
+
+### 9.3 Liquidity and anti-rug safeguards
+- **Liquidity locked minimum 12 months** (24 preferred) in a recognised
+  on-chain locker, 100% of initial liquidity unless a reason is
+  published in advance, with the lock transaction linked here before
+  launch. Consider burning a percentage of LP tokens for a permanent
+  floor, only if legal advice confirms it fits the utility design.
+- **No team unlock at launch**: team allocation keeps the 12-month
+  cliff and 24-month linear vesting already locked, enforced by a
+  vesting contract on-chain, not by promise. Initial circulating supply
+  kept low (under ~15% is the common anti-dump baseline).
+- **Anti-whale / anti-dump mechanics only if documented**: max wallet
+  or max transaction limits, sell cooldowns, or transfer taxes reduce
+  fungibility and can harm legitimate community use, so any such
+  mechanic is published with its rationale and a removal timeline
+  before deploy, never added silently. Broad distribution and vesting
+  are preferred over hidden limits.
+- **Governance friction**: quorum, voting delay, and timelocked
+  execution for treasury decisions, so one large holder cannot drain
+  funds in a single transaction.
+
+### 9.4 Disclosure and MiCA safeguards
+- **Whitepaper as regulated disclosure, not marketing**: offeror/issuer,
+  project, offer, token rights and obligations, underlying technology
+  (chain, standard, mint/burn/pause/upgrade, admin keys and holders),
+  specific risks, and environmental impact of the consensus mechanism,
+  following MiCA Article 6 / Annex I structure.
+- **Notification before publication** if required: MiCA whitepapers are
+  notified to the national competent authority at least 20 working days
+  before publication; the regulator does not approve in advance but can
+  require changes or suspend an offer. Whether an exemption applies
+  (small offer, existing utility, limited network) is a legal question,
+  not an assumption.
+- **Marketing matches the whitepaper**: no claims about future value,
+  no profit language, mandatory risk statements, and a 14-day
+  withdrawal right where MiCA requires it for retail buyers.
+- **Issuer is a legal person** before any public offer, which is why
+  constituting the non-profit κολεκτίβα comes first in the roadmap.
+- **Funds safeguarding** during any offer period, with a published
+  refund path if an offer is cancelled, as MiCA requires.
+- **Platform-parameter disclosure**: if a launch platform imposes its
+  own supply, decimals, bonding curve, tax, or incentive settings, the
+  final whitepaper states those parameters exactly and explains their
+  effect on characterisation and issuer responsibility before deploy.
+
+### 9.5 Community safeguards
+- Utility terms published per event before tickets or merch are offered
+  for DMTV; discounts and access are never implied beyond those terms.
+- Clear support and incident channel, published allocation dashboard or
+  explorer links, and regular reporting so holders can verify locks,
+  vesting, and treasury balances themselves.
+- Education first: every public announcement repeats that DMTV is a
+  community utility token, can lose all value, and is not an investment.
+
+*Sources consulted 2026-12-14: anti-rug / token launch safeguard guides
+(multisig, liquidity lock 12–24 months, vesting cliff/linear, timelocks,
+monitoring) and MiCA whitepaper guidance (Article 6 / Annex I,
+20-working-day notification, liability for incomplete or misleading
+disclosure). Final wording subject to legal advice.*
