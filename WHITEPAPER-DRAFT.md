@@ -237,3 +237,36 @@ financial instrument, or a claim on profits. Whether any future
 feature would change the legal classification under MiCA or Greek law
 is exactly what the requested legal opinion must confirm before any
 deploy, offer, or public promotion.
+
+## 11. Milestones / Roadmap
+
+Design-phase milestones only. No dates are promised and no launch is
+announced. Each milestone must be completed and publicly reported
+before the next one begins.
+
+- **M0 — Design locked (done, 2026-12-12):** name, symbol, supply,
+  allocation, vesting draft, locked coin/banner visuals.
+- **M1 — Community entity first:** constitute the DruiD MagicaL TribE
+  collective as a non-profit legal entity in Greece, so the issuer,
+  rights holder and tax treatment are clear.
+- **M2 — Legal opinion:** written MiCA / Greek-law opinion on
+  classification (community utility, real-life/RWA character),
+  whitepaper, notification, tax/VAT and permitted public wording.
+  No deploy or offer before this.
+- **M3 — Final whitepaper:** lawyer-checked final version replacing
+  this draft, with exact utility terms per event/product.
+- **M4 — Contract and safeguards:** audited contract code published
+  for inspection, multisig treasury, liquidity lock, vesting locks,
+  labelled public wallets.
+- **M5 — Testnet rehearsal:** full deploy/claim/utility rehearsal on
+  testnet, community testing, no real value.
+- **M6 — Controlled launch:** only if M1-M5 are complete and legal
+  advice permits it, with published allocation wallets, lock proofs
+  and anti-scam official-links page.
+- **M7 — Real-life utility:** first festival/event and merch utility
+  under published terms, then a public report on what was delivered.
+
+No milestone promises profit, price appreciation, yield, dividends,
+buybacks, or redemption rights.
+
+![DMTV milestones rune crystals](assets/DMTV-milestones-rune-crystals.jpg)
