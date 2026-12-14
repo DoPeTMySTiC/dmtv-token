@@ -221,3 +221,19 @@ with legal advice before any deploy. None of them is a promise of value.
 monitoring) and MiCA whitepaper guidance (Article 6 / Annex I,
 20-working-day notification, liability for incomplete or misleading
 disclosure). Final wording subject to legal advice.*
+
+## 10. Real-life / RWA character
+
+DMTV is designed as a **real-life community utility token with an RWA
+(Real World Assets) character**: its intended use is tied to real
+things and real participation — festival access under published event
+terms, merch and market products, community perks, and the tribe's
+real economy in Evia, Greece — not to screen speculation.
+
+Careful wording matters here. Calling DMTV "RWA" in this draft
+describes that real-life orientation only. It does **not** mean DMTV
+represents ownership of land, a share in an asset, a security, a
+financial instrument, or a claim on profits. Whether any future
+feature would change the legal classification under MiCA or Greek law
+is exactly what the requested legal opinion must confirm before any
+deploy, offer, or public promotion.
