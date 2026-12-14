@@ -40,12 +40,16 @@ Events, merch, community perks, and festival ticket use (access/discount/payment
 
 ## Initial buy: decide after lawyer (John 2026-12-12). No deploy yet.
 
-## Hold for Monday (John 2026-12-12)
-Keep everything for Monday lawyer round: Secret Sound, non-profit, DMTV token email #3. No deploy/publish/sale before.
+## Status update (2026-12-14)
+This design repository is public for transparency. The token itself is
+not deployed and not for sale. Legal review was requested on 2026-12-14,
+with constitution of the non-profit entity as the first priority. No
+deploy, initial buy, sale or public launch before written legal advice.
 
 ## Name case locked by John 2026-12-12: DruiD MagicaL TokeN VisioN (case sensitive)
 
 ## Final name/symbol locked by John 2026-12-12: DruiD MagicaL TokeN VisioN (DMTV), case sensitive.
 
-## Closed for Monday (John 2026-12-12)
-Announcement draft + whitepaper outline prepared, DMTV held for Monday lawyer. No deploy/publish/sale.
+## Whitepaper
+A whitepaper draft is included in this repository for transparency. It is
+not a final whitepaper and creates no offer, sale or promise of return.

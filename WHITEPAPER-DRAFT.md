@@ -1,9 +1,10 @@
 # DruiD MagicaL TokeN VisioN (DMTV) — Whitepaper Draft v2
 
-**Status: DRAFT — not published, not for sale, no deploy before legal advice.**
-Prepared 2026-12-12 from the design John locked the same day. For the Monday
-lawyer package (Secret Sound · non-profit · DMTV). Nothing in this draft is a
-promise of profit, return, dividend or buyback.
+**Status: DRAFT — published for transparency only, not a final whitepaper,
+not for sale, no deploy before legal advice.**
+Prepared 2026-12-12 from the design locked the same day. Legal review was
+requested on 2026-12-14. Nothing in this draft is a promise of profit,
+return, dividend or buyback.
 
 ---
 
@@ -69,21 +70,20 @@ re-locked before deploy — never silently.
 
 ## 5. Wallets and security
 
-- A dedicated DMTV wallet was created in the Gate app on 2026-12-12
-  (Wallet 01 / Account 01, $0). Seed held offline by John, never in chat or
-  screenshots. Existing ETH in Earn is separate and untouchable.
+- A dedicated DMTV wallet was prepared on 2026-12-12, separate from
+  personal wallets. Recovery material is held offline and never shared.
 - Separate wallets per allocation; hardware wallet for treasury and team.
-- Seed backups offline in two places John controls.
+- Recovery backups held offline in two places.
 - Small test transfer first; allocation addresses published after deploy.
 - No initial buy amount has been decided — that decision comes after the
   lawyer, not before.
 
 ## 6. Roadmap
 
-1. **Legal first (Monday package):** written opinion on issuing and promoting
+1. **Legal first:** written opinion on issuing and promoting
    DMTV in Greece/EU (MiCA classification, whitepaper/notification duties,
    tax treatment), together with Secret Sound and the non-profit setup.
-2. **Issuer:** decide who issues — John personally or the non-profit legal
+2. **Issuer:** decide who issues — an individual or the non-profit legal
    entity once established — and align public wording with that reality.
 3. **Platform:** confirm Gate Fun fixed parameters vs. own contract; lock
    tax / community-incentive choices; finalise this whitepaper with the
