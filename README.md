@@ -15,6 +15,21 @@ initial buy, or public launch will happen before written legal
 advice on characterisation, whitepaper/notification obligations,
 issuer structure, and permitted public wording.
 
+![DMTV milestones rune crystals](assets/DMTV-milestones-rune-crystals.jpg)
+
+**Milestones — design phase only**
+
+- **M0 — Design locked:** name, symbol, supply, allocation and locked visuals.
+- **M1 — Non-profit entity first:** constitute the DruiD MagicaL TribE collective as a non-profit legal entity in Greece.
+- **M2 — Written legal opinion:** no deploy, offer or sale before written legal advice.
+- **M3 — Final whitepaper:** lawyer-checked version with exact utility terms.
+- **M4 — Contract and safeguards:** audited code, multisig treasury, locks and labelled public wallets.
+- **M5 — Testnet rehearsal:** community testing with no real value.
+- **M6 — Controlled launch only if legal:** only after M1–M5 are complete and legal advice permits it.
+- **M7 — Real-life utility:** first event/merch utility under published terms, then a public report.
+
+**Not deployed. Not for sale. No profit promise.**
+
 ## Design summary
 
 - Name: **DruiD MagicaL TokeN VisioN**
